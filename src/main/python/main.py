@@ -223,14 +223,17 @@ def cmd_flash(dev, offset, firmware, progress_cb=console_progress, complete_cb=c
 
 def cmd_reboot_evision(dev, progress_cb=console_progress, complete_cb=console_complete, error_cb=console_error):
     progress_cb("Reboot to bootloader", 0)
+    # AA55A55AFF0033CC
     hid_set_feature(dev, struct.pack("<II", 0x5AA555AA, 0xCC3300FF))
+    # AA42895AFF7162CC
+    #hid_set_feature(dev, struct.pack("<II", 0x5A8942AA, 0xCC6271FF))
     progress_cb("Reboot to bootloader", 0.5)
     time.sleep(5)
     complete_cb()
 
 def cmd_reboot_hfd(dev, progress_cb=console_progress, complete_cb=console_complete, error_cb=console_error):
     progress_cb("Reboot to bootloader", 0)
-    hid_set_feature(dev, struct.pack("<II", 0x5A8942AA, 0xCC6271FF))
+    hid_set_feature(dev, struct.pack("<II", 0x5A8942AA, 0xCC6272FF))
     progress_cb("Reboot to bootloader", 0.5)
     time.sleep(5)
     complete_cb()
