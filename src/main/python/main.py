@@ -128,6 +128,13 @@ DEVICE_DESC = {
     (0x046a, 0x00e1): "Cherry G80-3000N RGB (US)",
     (0x046a, 0x01a6): "Cherry MX Board 2.0S",
     (0x046a, 0x0079): "Cherry MX Board 3.0S",
+    (0x046a, 0x01d7): "Cherry Xtrfy MX 3.1 RGB",
+    (0x0C45, 0x8006): "XTRFY K4 RGB",
+    (0x0C45, 0x6741): "XTRFY K3 RGB",
+    (0x0C45, 0x8504): "Titanwolf Enforcer RGB",
+    (0x0c45, 0x6515): "Titanwolf Enforcer",
+    (0x0C45, 0x7697): "Havit HV-KB432L",
+    (0x1C6C, 0xC00C): "Xtrfy K5 RGB Compact",
 }
 
 def get_platform():
